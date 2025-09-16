@@ -1,0 +1,19 @@
+{
+  "rules": "Belum ada rules.",
+  "info": "Belum ada info.",
+  "triggers": [
+    "#kawancewe",
+    "#kawancowo"
+  ],
+  "badwords": [
+    "bocil",
+    "ngentot",
+    "ngewe",
+    "vcs",
+    "bokep",
+    "asupan"
+  ],
+  "welcome": "Halo {mention}, selamat datang di {botname}! \ud83c\udf89\nID Kamu: {user_id}\nSaldo koinmu: {coin} \ud83d\udcb0",
+  "reset_hour": 1,
+  "welcome_msg": "Halo {fullname}! \ud83c\udf89  \nKamu sudah berhasil join di bot menfess.  \n\ud83d\udccc Username: @{username}  \n\ud83c\udd94 ID: {user_id}  \n\ud83d\udcb0 Saldo koin: {coin}  \n\u23f0 Waktu bergabung: {time}\n\ud83d\udc64 Status: {status}"
+}

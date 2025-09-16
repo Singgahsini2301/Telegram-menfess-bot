@@ -1,0 +1,10 @@
+{
+  "member": {
+    "cost_per_msg": 20,
+    "daily_limit": 5
+  },
+  "vip": {
+    "cost_per_msg": 10,
+    "daily_limit": 20
+  }
+}
