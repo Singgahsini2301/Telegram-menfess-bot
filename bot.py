@@ -8,12 +8,11 @@ import time
 from datetime import datetime
 
 # === KONFIGURASI ===
-TOKEN = "8295586466:AAF-BhE2Q4dLOEBvnwuyitstlnnSrFnG2Ug"
+API_TOKEN = os.environ.get("BOT_TOKEN")
 CHANNEL_ID = -1002930129168
 LOG_ADMIN_CHANNEL = -1002824448972
 FORCE_GROUP = -1003020506330
-ADMIN_ID = 8460412609
-
+ADMIN_ID = int(os.environ.get("ADMIN_ID"))
 bot = telebot.TeleBot(TOKEN, parse_mode="HTML")
 
 # === DATABASE USER ===
@@ -708,5 +707,4 @@ threading.Thread(target=auto_backup, daemon=True).start()
 
 # === JALANKAN BOT ===
 print("🤖 Bot aktif...")
-bot.infinity_polling(skip_pending=True)
-ķ
+bot.infinity_polling(skip_pending=True)ķ
